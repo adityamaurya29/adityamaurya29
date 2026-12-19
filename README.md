@@ -1,13 +1,13 @@
 # Aditya Maurya
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=ADITYA%20MAURYA&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%7C%20LEARN%20%7C%20BUILD&descAlignY=60&descSize=14" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=ADITYA%20MAURYA&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=THINK.%20CREATE.%20REPEAT.&descAlignY=60&descSize=14" width="100%"/>
 </p>
 
 <h3 align="center">student :3</h3>
 
 <p align="center">
-  <i>somewhere between logic and creativity.</i>
+  <i>driven by curiosity, defined by code.</i>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ### `> whoami`
 
-Yoo ,I am a B.Tech Computer Science student learning programming, technology and the world of software development.
+Yoo, I am a B.Tech Computer Science student learning programming, technology and the world of software development.
 
 Currently building my basic fundamentals, exploring new technologies and learning how to turn ideas into reality through code.
 
@@ -30,17 +30,17 @@ Currently building my basic fundamentals, exploring new technologies and learnin
 
 - Building fundamentals in C++, Python & HTML
 - Exploring AI tools, prompting & automation
+
 ### `> tech_stack`
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,html,css,git,github,vscode,linux&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=html,github,vscode,cpp,css&theme=dark"/>
 </p>
 
 ### `> interests`
 
 - Software Engineering
 - Artificial Intelligence
-
 
 ### `> github_stats`
 
@@ -49,16 +49,10 @@ Currently building my basic fundamentals, exploring new technologies and learnin
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityamaurya29&layout=compact&theme=github_dark&hide_border=true" height="165"/>
 </p>
 
-### `> contribution_graph`
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityamaurya29&theme=github-compact&hide_border=true" width="100%"/>
-</p>
-
 ---
 
 <p align="center">
-  <i>"Code is like humor. When you have to explain it, it’s bad.."</i>
+  <i>"Code is like humor. When you have to explain it, it’s bad."</i>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer"/>
 </p>
