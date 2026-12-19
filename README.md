@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=ADITYA%20MAURYA&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=THINK.%20CREATE.%20REPEAT.&descAlignY=60&descSize=14" width="100%"/>
 </p>
 
-<h3 align="center">student :3</h3>
+<h3 align="center">Hyyy 🫡</h3>
 
 <p align="center">
   <i>driven by curiosity, defined by code.</i>
