@@ -1,4 +1,6 @@
-# Aditya Maurya
+<p align="center">
+  <img src="./banner.jpg" width="100%" alt="Banner" />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=ADITYA%20MAURYA&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=THINK.%20CREATE.%20REPEAT.&descAlignY=60&descSize=14" width="100%"/>
